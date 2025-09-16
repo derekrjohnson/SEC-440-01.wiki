@@ -67,9 +67,6 @@ sudo velociraptor --config /etc/velociraptor/server.config.yaml user add admin -
 # Enable UFW if not already enabled
 sudo ufw enable
 
-# Allow SSH (important!)
-sudo ufw allow ssh
-
 # Allow Velociraptor ports (adjust IP range to match your network)
 sudo ufw allow 8000
 sudo ufw allow 8889
