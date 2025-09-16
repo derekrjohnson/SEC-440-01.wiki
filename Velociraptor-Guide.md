@@ -119,3 +119,11 @@ sudo journalctl -u velociraptor -f
 # Test web interface from another machine
 # Navigate to: https://YOUR_SERVER_IP:8889/
 ```
+## Making the client package 
+<img width="662" height="503" alt="image" src="https://github.com/user-attachments/assets/0a38c5f5-0377-4283-a5f3-f578ca6bff7a" />
+
+Navigate to server --> "+" button --> search "msi" --> select Server.Utils.CreateMSI
+<img width="507" height="222" alt="image" src="https://github.com/user-attachments/assets/746ef9ce-4a53-4896-bc0d-b56fdc74921a" />
+
+Click the Launch button on the bottom. Next click on the newly created row and navigate to the Uploaded Files tab. Finally, click the msi file under the vfs_path column to download the msi installer.
+<img width="953" height="487" alt="image" src="https://github.com/user-attachments/assets/fe000f68-2e20-4047-8786-a5dacb18cc6c" />
